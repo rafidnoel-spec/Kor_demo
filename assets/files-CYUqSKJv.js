@@ -1,0 +1,1 @@
+var e=e=>`/api`+e,t=t=>{e=t},n=t=>e(t),r=`./icon.svg`;function i(e){location.hash=e,location.reload()}export{t as i,i as n,r,n as t};
